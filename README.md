@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Jack-mi/Jack-mi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Miller (Jack-mi)
 
-Here are some ideas to get you started:
+**AI Engineer & FDE · Agent Harnesses · Multi-Agent Orchestration · MCP**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*I build agent infrastructure that survives production.*
+
+</div>
+
+---
+
+## 🔨 Selected OSS Contributions
+
+Merged, shipped, and running in real projects — direct links, no activity-digging required.
+
+**[Archon](https://github.com/coleam00/Archon)** — `37 merged PRs` here, `52` across the account:
+
+- **Reliability**: stuck tool-call kill switch; git worktree failure rollback for large repos; Codex credential preflight race fix
+- **Config governance**: closed the gap where repo-level `config.yaml` silently bypassed global concurrency caps (incl. YAML merge-key shadowing)
+- **Observability**: Codex status/cost reporting; Claude subagent activity persisted as child rows with lifecycle + streamed text; schema-strict start receipts (`zod`)
+- **UX**: batch skill installs under one human-approved card with per-item allow/deny
+
+**[OpenMausBot](https://github.com/milind-soni/OpenMausBot)** — `4 merged PRs`
+MCP in production: auth/Elicitation interaction, multi-bot delegation with sub-agent visualization, and a message `react` tool for bots running inside room threads.
+
+Also contributed to: **[worktrunk](https://github.com/max-sixty/worktrunk)** (2), **[CAMEL](https://github.com/camel-ai/camel)** (1), **[OASIS](https://github.com/camel-ai/oasis)** (1)
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[codexwright](https://github.com/Jack-mi/codexwright)** | Build, migrate, evaluate, and verify Codex SDK agentic workflows — from Codex, Claude Code, or OpenCode, via Agent Skills + a human-approved MCP server | Python |
+| **[realTalk](https://github.com/Jack-mi/realTalk)** | Open-source writing harness that imitates a specific author's voice (zh/en), aligned with Spiral's architecture | TypeScript |
+| **[proofloom](https://github.com/Jack-mi/proofloom)** | Reproducible workbench for Lean proof reduction and evidence tracking | Python |
+| **LLM Stock Analyzer** | LLM-powered A/H/US market analysis: multi-source quotes + real-time news + decision dashboard + multi-channel push, zero-cost scheduled runs | Python |
+
+## 🧭 Focus
+
+- **Agent harnesses** — making AI coding deterministic and repeatable
+- **Agent memory** — unified Context DB: memory + RAG + skills in one self-evolving store
+- **Multi-agent systems** — from CAMEL/OASIS research contributions (2025) to production orchestration (2026)
