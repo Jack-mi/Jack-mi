@@ -33,7 +33,7 @@ Also contributed to: **[worktrunk](https://github.com/max-sixty/worktrunk)**, **
 | **[codexwright](https://github.com/Jack-mi/codexwright)** | Build, migrate, evaluate, and verify Codex SDK agentic workflows — from Codex, Claude Code, or OpenCode, via Agent Skills + a human-approved MCP server | Python |
 | **[realTalk](https://github.com/Jack-mi/realTalk)** | Open-source writing harness that imitates a specific author's voice (zh/en), aligned with Spiral's architecture | TypeScript |
 | **[proofloom](https://github.com/Jack-mi/proofloom)** | Reproducible workbench for Lean proof reduction and evidence tracking | Python |
-| **[谷雨记 agriculture_app](https://github.com/Jack-mi/agriculture_app)** | Offline-first WeChat mini-program: an electronic farm ledger for grain growers — local-first writes, per-collection sync, silent openid onboarding, weather via zero-key cloud functions | JS / WeChat Cloud |
+| **[田祖记 agriculture_app](https://github.com/Jack-mi/agriculture_app)** | Offline-first WeChat mini-program: an electronic farm ledger for grain growers — local-first writes, per-collection sync, silent openid onboarding, weather via zero-key cloud functions | JS / WeChat Cloud |
 | **LLM Stock Analyzer** | LLM-powered A/H/US market analysis: multi-source quotes + real-time news + decision dashboard + multi-channel push, zero-cost scheduled runs | Python |
 
 ## 🧭 Focus
