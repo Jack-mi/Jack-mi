@@ -2,7 +2,7 @@
 
 # Miller (Jack-mi)
 
-**AI Engineer & FDE · Agent Harnesses · Multi-Agent Orchestration · MCP**
+**AI Engineer & FDE · Agent Harnesses · Multi-Agent Orchestration**
 
 *I build agent infrastructure that survives production.*
 
