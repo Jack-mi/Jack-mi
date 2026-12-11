@@ -14,17 +14,17 @@
 
 Merged, shipped, and running in real projects — direct links, no activity-digging required.
 
-**[Archon](https://github.com/coleam00/Archon)** — **#5 contributor** (of 100+), `38 commits` + `37 merged PRs` (`52` across the account):
+**[Archon](https://github.com/coleam00/Archon)** — **#5 contributor** (of 100+), `38 commits` shipped into the core:
 
 - **Reliability**: stuck tool-call kill switch; git worktree failure rollback for large repos; Codex credential preflight race fix
 - **Config governance**: closed the gap where repo-level `config.yaml` silently bypassed global concurrency caps (incl. YAML merge-key shadowing)
 - **Observability**: Codex status/cost reporting; Claude subagent activity persisted as child rows with lifecycle + streamed text; schema-strict start receipts (`zod`)
 - **UX**: batch skill installs under one human-approved card with per-item allow/deny
 
-**[OpenMausBot](https://github.com/milind-soni/OpenMausBot)** — `32 commits` / `4 merged PRs`
+**[OpenMausBot](https://github.com/milind-soni/OpenMausBot)** — `32 commits`
 MCP in production: auth/Elicitation interaction, multi-bot delegation with sub-agent visualization, and a message `react` tool for bots running inside room threads.
 
-Also contributed to: **[worktrunk](https://github.com/max-sixty/worktrunk)** (2), **[CAMEL](https://github.com/camel-ai/camel)** (1), **[OASIS](https://github.com/camel-ai/oasis)** (1)
+Also contributed to: **[worktrunk](https://github.com/max-sixty/worktrunk)**, **[CAMEL](https://github.com/camel-ai/camel)**, **[OASIS](https://github.com/camel-ai/oasis)**
 
 ## 🚀 Featured Projects
 
