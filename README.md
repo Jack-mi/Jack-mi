@@ -42,3 +42,10 @@ Also contributed to: **[worktrunk](https://github.com/max-sixty/worktrunk)**, **
 - **Agent memory** — unified Context DB: memory + RAG + skills in one self-evolving store
 - **Multi-agent systems** — from CAMEL/OASIS research contributions (2025) to production orchestration (2026)
 - **Personal AI assistants (PA)** — where most of my side projects point: agent memory, peer-to-peer agent communication, always-on personal assistants
+
+## 🛠 Free Web Tools
+
+- **[RoofPitchLab](https://roofpitchcalculator.app)** — Free roof pitch, slope, rafter length, and shingle calculator
+- **[MilitaryPayChart](https://militarypaychart.app)** — 2026 official DFAS & 2027 U.S. military pay & drill pay scenario charts
+- **[PoE2LootFilter](https://poe2lootfilter.app)** — Free Path of Exile 2 v1.0 `.filter` generator & preset builder
+- **[HeavenlyVirtuesTest](https://my7heavenlyvirtues.com)** — 7 Heavenly Virtues personality quiz and reference guide
